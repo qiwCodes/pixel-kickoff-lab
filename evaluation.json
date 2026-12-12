@@ -1,0 +1,538 @@
+{
+  "generation": 280,
+  "engineSHA256": "d82f3ec4f89613979dcb0e4e072429c88414353da36be41653ef6679000062e7",
+  "modelSHA256": "75c0831352885c9e28d94edc077b6395bc0c259991e280fea1e21d07d6c047a7",
+  "seeds": [
+    9000001,
+    9000002,
+    9000003,
+    9000004,
+    9000005,
+    9000006,
+    9000007,
+    9000008,
+    9000009,
+    9000010,
+    9000011,
+    9000012,
+    9000013,
+    9000014,
+    9000015,
+    9000016,
+    9000017,
+    9000018,
+    9000019,
+    9000020,
+    9000021,
+    9000022,
+    9000023,
+    9000024
+  ],
+  "randomBankWeightSeeds": [
+    8100001,
+    8100024
+  ],
+  "matchSeconds": 60,
+  "hz": 30,
+  "interpretation": "Each row counts 24 matched kickoff seeds twice (left/right). Raw totals for the focal team; no shaping points. Only randomBank policies are new to both training and selection. Other opponents share training lineage. One fixed training run, not independent replication.",
+  "comparisons": [
+    {
+      "focal": "initial",
+      "opponent": "randomBank",
+      "total": {
+        "matches": 48,
+        "wins": 0,
+        "draws": 48,
+        "losses": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "contacts": 4,
+        "kicks": 0,
+        "scoreless": 48
+      },
+      "asLeft": {
+        "matches": 24,
+        "wins": 0,
+        "draws": 24,
+        "losses": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "contacts": 1,
+        "kicks": 0,
+        "scoreless": 24
+      },
+      "asRight": {
+        "matches": 24,
+        "wins": 0,
+        "draws": 24,
+        "losses": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "contacts": 3,
+        "kicks": 0,
+        "scoreless": 24
+      }
+    },
+    {
+      "focal": "champion",
+      "opponent": "randomBank",
+      "total": {
+        "matches": 48,
+        "wins": 19,
+        "draws": 24,
+        "losses": 5,
+        "goalsFor": 58,
+        "goalsAgainst": 17,
+        "contacts": 384,
+        "kicks": 338,
+        "scoreless": 21
+      },
+      "asLeft": {
+        "matches": 24,
+        "wins": 10,
+        "draws": 11,
+        "losses": 3,
+        "goalsFor": 31,
+        "goalsAgainst": 9,
+        "contacts": 204,
+        "kicks": 177,
+        "scoreless": 10
+      },
+      "asRight": {
+        "matches": 24,
+        "wins": 9,
+        "draws": 13,
+        "losses": 2,
+        "goalsFor": 27,
+        "goalsAgainst": 8,
+        "contacts": 180,
+        "kicks": 161,
+        "scoreless": 11
+      }
+    },
+    {
+      "focal": "initial",
+      "opponent": "initialRival",
+      "total": {
+        "matches": 48,
+        "wins": 0,
+        "draws": 48,
+        "losses": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "contacts": 21,
+        "kicks": 0,
+        "scoreless": 48
+      },
+      "asLeft": {
+        "matches": 24,
+        "wins": 0,
+        "draws": 24,
+        "losses": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "contacts": 18,
+        "kicks": 0,
+        "scoreless": 24
+      },
+      "asRight": {
+        "matches": 24,
+        "wins": 0,
+        "draws": 24,
+        "losses": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "contacts": 3,
+        "kicks": 0,
+        "scoreless": 24
+      }
+    },
+    {
+      "focal": "champion",
+      "opponent": "initialRival",
+      "total": {
+        "matches": 48,
+        "wins": 21,
+        "draws": 21,
+        "losses": 6,
+        "goalsFor": 42,
+        "goalsAgainst": 18,
+        "contacts": 565,
+        "kicks": 515,
+        "scoreless": 15
+      },
+      "asLeft": {
+        "matches": 24,
+        "wins": 11,
+        "draws": 11,
+        "losses": 2,
+        "goalsFor": 25,
+        "goalsAgainst": 8,
+        "contacts": 267,
+        "kicks": 248,
+        "scoreless": 8
+      },
+      "asRight": {
+        "matches": 24,
+        "wins": 10,
+        "draws": 10,
+        "losses": 4,
+        "goalsFor": 17,
+        "goalsAgainst": 10,
+        "contacts": 298,
+        "kicks": 267,
+        "scoreless": 7
+      }
+    },
+    {
+      "focal": "initial",
+      "opponent": "archive70",
+      "total": {
+        "matches": 48,
+        "wins": 1,
+        "draws": 46,
+        "losses": 1,
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "contacts": 6,
+        "kicks": 0,
+        "scoreless": 45
+      },
+      "asLeft": {
+        "matches": 24,
+        "wins": 1,
+        "draws": 22,
+        "losses": 1,
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "contacts": 5,
+        "kicks": 0,
+        "scoreless": 22
+      },
+      "asRight": {
+        "matches": 24,
+        "wins": 0,
+        "draws": 24,
+        "losses": 0,
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "contacts": 1,
+        "kicks": 0,
+        "scoreless": 23
+      }
+    },
+    {
+      "focal": "champion",
+      "opponent": "archive70",
+      "total": {
+        "matches": 48,
+        "wins": 28,
+        "draws": 14,
+        "losses": 6,
+        "goalsFor": 111,
+        "goalsAgainst": 55,
+        "contacts": 746,
+        "kicks": 639,
+        "scoreless": 3
+      },
+      "asLeft": {
+        "matches": 24,
+        "wins": 15,
+        "draws": 6,
+        "losses": 3,
+        "goalsFor": 58,
+        "goalsAgainst": 24,
+        "contacts": 310,
+        "kicks": 264,
+        "scoreless": 2
+      },
+      "asRight": {
+        "matches": 24,
+        "wins": 13,
+        "draws": 8,
+        "losses": 3,
+        "goalsFor": 53,
+        "goalsAgainst": 31,
+        "contacts": 436,
+        "kicks": 375,
+        "scoreless": 1
+      }
+    },
+    {
+      "focal": "initial",
+      "opponent": "archive140",
+      "total": {
+        "matches": 48,
+        "wins": 0,
+        "draws": 36,
+        "losses": 12,
+        "goalsFor": 0,
+        "goalsAgainst": 16,
+        "contacts": 18,
+        "kicks": 1,
+        "scoreless": 36
+      },
+      "asLeft": {
+        "matches": 24,
+        "wins": 0,
+        "draws": 17,
+        "losses": 7,
+        "goalsFor": 0,
+        "goalsAgainst": 9,
+        "contacts": 9,
+        "kicks": 0,
+        "scoreless": 17
+      },
+      "asRight": {
+        "matches": 24,
+        "wins": 0,
+        "draws": 19,
+        "losses": 5,
+        "goalsFor": 0,
+        "goalsAgainst": 7,
+        "contacts": 9,
+        "kicks": 1,
+        "scoreless": 19
+      }
+    },
+    {
+      "focal": "champion",
+      "opponent": "archive140",
+      "total": {
+        "matches": 48,
+        "wins": 24,
+        "draws": 13,
+        "losses": 11,
+        "goalsFor": 91,
+        "goalsAgainst": 63,
+        "contacts": 1066,
+        "kicks": 842,
+        "scoreless": 5
+      },
+      "asLeft": {
+        "matches": 24,
+        "wins": 14,
+        "draws": 5,
+        "losses": 5,
+        "goalsFor": 50,
+        "goalsAgainst": 32,
+        "contacts": 468,
+        "kicks": 395,
+        "scoreless": 3
+      },
+      "asRight": {
+        "matches": 24,
+        "wins": 10,
+        "draws": 8,
+        "losses": 6,
+        "goalsFor": 41,
+        "goalsAgainst": 31,
+        "contacts": 598,
+        "kicks": 447,
+        "scoreless": 2
+      }
+    },
+    {
+      "focal": "initial",
+      "opponent": "archive210",
+      "total": {
+        "matches": 48,
+        "wins": 2,
+        "draws": 27,
+        "losses": 19,
+        "goalsFor": 3,
+        "goalsAgainst": 30,
+        "contacts": 54,
+        "kicks": 6,
+        "scoreless": 27
+      },
+      "asLeft": {
+        "matches": 24,
+        "wins": 2,
+        "draws": 11,
+        "losses": 11,
+        "goalsFor": 3,
+        "goalsAgainst": 16,
+        "contacts": 20,
+        "kicks": 1,
+        "scoreless": 11
+      },
+      "asRight": {
+        "matches": 24,
+        "wins": 0,
+        "draws": 16,
+        "losses": 8,
+        "goalsFor": 0,
+        "goalsAgainst": 14,
+        "contacts": 34,
+        "kicks": 5,
+        "scoreless": 16
+      }
+    },
+    {
+      "focal": "champion",
+      "opponent": "archive210",
+      "total": {
+        "matches": 48,
+        "wins": 17,
+        "draws": 5,
+        "losses": 26,
+        "goalsFor": 82,
+        "goalsAgainst": 103,
+        "contacts": 1244,
+        "kicks": 981,
+        "scoreless": 0
+      },
+      "asLeft": {
+        "matches": 24,
+        "wins": 6,
+        "draws": 3,
+        "losses": 15,
+        "goalsFor": 34,
+        "goalsAgainst": 50,
+        "contacts": 763,
+        "kicks": 576,
+        "scoreless": 0
+      },
+      "asRight": {
+        "matches": 24,
+        "wins": 11,
+        "draws": 2,
+        "losses": 11,
+        "goalsFor": 48,
+        "goalsAgainst": 53,
+        "contacts": 481,
+        "kicks": 405,
+        "scoreless": 0
+      }
+    },
+    {
+      "focal": "initial",
+      "opponent": "trainedRival",
+      "total": {
+        "matches": 48,
+        "wins": 4,
+        "draws": 17,
+        "losses": 27,
+        "goalsFor": 9,
+        "goalsAgainst": 42,
+        "contacts": 61,
+        "kicks": 13,
+        "scoreless": 14
+      },
+      "asLeft": {
+        "matches": 24,
+        "wins": 2,
+        "draws": 7,
+        "losses": 15,
+        "goalsFor": 3,
+        "goalsAgainst": 20,
+        "contacts": 39,
+        "kicks": 10,
+        "scoreless": 6
+      },
+      "asRight": {
+        "matches": 24,
+        "wins": 2,
+        "draws": 10,
+        "losses": 12,
+        "goalsFor": 6,
+        "goalsAgainst": 22,
+        "contacts": 22,
+        "kicks": 3,
+        "scoreless": 8
+      }
+    },
+    {
+      "focal": "champion",
+      "opponent": "trainedRival",
+      "total": {
+        "matches": 48,
+        "wins": 20,
+        "draws": 15,
+        "losses": 13,
+        "goalsFor": 107,
+        "goalsAgainst": 89,
+        "contacts": 725,
+        "kicks": 630,
+        "scoreless": 5
+      },
+      "asLeft": {
+        "matches": 24,
+        "wins": 8,
+        "draws": 7,
+        "losses": 9,
+        "goalsFor": 48,
+        "goalsAgainst": 50,
+        "contacts": 344,
+        "kicks": 297,
+        "scoreless": 3
+      },
+      "asRight": {
+        "matches": 24,
+        "wins": 12,
+        "draws": 8,
+        "losses": 4,
+        "goalsFor": 59,
+        "goalsAgainst": 39,
+        "contacts": 381,
+        "kicks": 333,
+        "scoreless": 2
+      }
+    }
+  ],
+  "demo": {
+    "seed": 930,
+    "before": {
+      "score": [
+        0,
+        0
+      ],
+      "touches": [
+        0,
+        0
+      ],
+      "kicks": [
+        0,
+        0
+      ],
+      "goals": []
+    },
+    "after": {
+      "score": [
+        5,
+        0
+      ],
+      "touches": [
+        13,
+        15
+      ],
+      "kicks": [
+        11,
+        14
+      ],
+      "goals": [
+        {
+          "tick": 66,
+          "team": 0
+        },
+        {
+          "tick": 409,
+          "team": 0
+        },
+        {
+          "tick": 1363,
+          "team": 0
+        },
+        {
+          "tick": 1550,
+          "team": 0
+        },
+        {
+          "tick": 1777,
+          "team": 0
+        }
+      ]
+    }
+  }
+}

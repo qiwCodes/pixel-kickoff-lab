@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#16192d">
+<title>Pixel Kickoff Lab · 2v2 self-play</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main>
+<header>
+  <div class="brand"><svg viewBox="0 0 30 30" aria-hidden="true"><path fill="#ffcd70" d="M7 1h16v3h4v5h3v12h-3v5h-4v3H7v-3H3v-5H0V9h3V4h4Z"/><path fill="#252440" d="M9 1h12v4H9zm4 8h4v2h3v6h-2v3h-6v-3h-2v-6h3zM0 10h4v8H0zm26 0h4v8h-4zM5 22h6v5H5zm14 0h6v5h-6z"/></svg><h1>Pixel Kickoff <em>Lab</em></h1></div>
+  <div class="top"><span data-i="sub">2v2 self-play</span><button id="lang" aria-label="Change language">ไทย</button></div>
+</header>
+<div class="layout">
+<section class="arena" aria-label="Match viewer">
+ <div class="match"><canvas id="field" width="576" height="378" role="img" aria-label="Ember on the left attacks right. Tide on the right attacks left."></canvas>
+ <div class="status" id="notice" role="status">Loading teams…</div></div>
+ <div class="controls">
+  <button id="play" type="button" class="primary" title="Play / Pause (Space)" aria-label="Pause"><svg width="19" height="19" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path id="play-icon" d="M4 2h4v16H4zM12 2h4v16h-4z"/></svg><span data-i="pause">Pause</span></button>
+  <button id="again" type="button" title="Restart the same seed (R)" aria-label="Restart the same seed"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 8A7.3 7.3 0 1 1 3 13M3 2v6h6"/></svg></button>
+  <input id="seek" type="range" value="0" min="0" max="1800" step="1" aria-label="Match timeline">
+  <output id="elapsed">00:00</output>
+  <button id="speed" type="button" title="Change playback speed" aria-label="Change playback speed">1×</button>
+ </div>
+</section>
+<aside>
+ <div class="lab">
+  <div class="overline"><i></i><span data-i="compare">Compare policies</span></div>
+  <p data-i="hint">Same kickoff. Same clock. Switch teams’ training stage at any moment.</p>
+  <div id="modes" role="group" aria-label="Compare model snapshots">
+    <button class="mode" data-mode="before" aria-pressed="false"><span><b data-i="before">Before training</b><small data-i="random">Random weights</small></span><output id="startScore">0 : 0</output></button>
+    <button class="mode" data-mode="after" aria-pressed="true"><span><b data-i="after">After self-play</b><small id="gen"></small></span><output id="endScore">0 : 0</output></button>
+  </div>
+  <form id="newgame"><label for="seed" data-i="seed">Kickoff seed</label><div class="seedrow"><input type="number" min="1" max="999999" step="1" required inputmode="numeric" id="seed" value="7"><button id="apply" type="submit" data-i="load">Load</button><button id="shuffle" type="button" title="Random seed" aria-label="Random seed"><svg viewBox="0 0 20 20" width="21" height="21" aria-hidden="true"><rect x="2" y="2" width="16" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><g fill="currentColor"><circle cx="6" cy="6" r="1.5"/><circle cx="14" cy="6" r="1.5"/><circle cx="10" cy="10" r="1.5"/><circle cx="6" cy="14" r="1.5"/><circle cx="14" cy="14" r="1.5"/></g></svg></button></div></form>
+ </div>
+ <div class="stats">
+ <div class="overline"><i></i><span data-i="stats">On the pitch</span></div>
+ <div class="pair"><strong class="home">EMBER</strong><span>2 v 2</span><strong class="away">TIDE</strong></div>
+ <div class="pair digits"><b id="ta">0</b><span data-i="touch">Contacts</span><b id="tb">0</b></div>
+ <div class="pair digits"><b id="ka">0</b><span data-i="kick">Kicks</span><b id="kb">0</b></div>
+ </div>
+</aside>
+</div>
+<details id="explain">
+ <summary><span class="q">?</span><span data-i="how">What do the players actually learn?</span><span class="toggle">+</span></summary>
+ <div class="learn"><section><h2 data-i="read">Observations</h2><p data-i="readBody"></p></section><section><h2 data-i="reward">Feedback</h2><p data-i="rewardBody"></p></section><section><h2 data-i="compareGuide">Fair comparison</h2><p data-i="guideBody"></p></section></div>
+</details>
+</main>
+<script type="module" src="./game.mjs"></script>
+</body></html>

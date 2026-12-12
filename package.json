@@ -1,0 +1,15 @@
+{
+  "name": "pixel-kickoff-lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node serve.mjs",
+    "test": "node --test",
+    "train": "node train.mjs",
+    "evaluate": "node evaluate.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

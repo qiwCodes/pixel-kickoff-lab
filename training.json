@@ -1,0 +1,411 @@
+{
+  "seed": 7312027,
+  "population": 48,
+  "eliteCount": 6,
+  "generations": 280,
+  "seconds": 18,
+  "decisionsPerSecond": 10,
+  "matchesPerCandidate": 6,
+  "trainingMatches": 80640,
+  "selectionMatches": 180,
+  "checkpointEvery": 5,
+  "selectionFirstSeed": 2000100,
+  "selectionLastSeed": 2000114,
+  "selectionSeconds": 30,
+  "selectionOpponents": "initialRival + 4 archived checkpoints",
+  "trainingTraceUnits": "Leader totals per six 18-second games on changing training seeds. Not evaluations.",
+  "history": [
+    {
+      "generation": 5,
+      "leaderMeanFitness": 0.56154,
+      "leaderGoals": 3,
+      "leaderConceded": 0,
+      "leaderTouches": 16
+    },
+    {
+      "generation": 10,
+      "leaderMeanFitness": 0.65207,
+      "leaderGoals": 4,
+      "leaderConceded": 0,
+      "leaderTouches": 5
+    },
+    {
+      "generation": 15,
+      "leaderMeanFitness": 0.50064,
+      "leaderGoals": 3,
+      "leaderConceded": 0,
+      "leaderTouches": 11
+    },
+    {
+      "generation": 20,
+      "leaderMeanFitness": 0.52707,
+      "leaderGoals": 5,
+      "leaderConceded": 2,
+      "leaderTouches": 20
+    },
+    {
+      "generation": 25,
+      "leaderMeanFitness": 0.89374,
+      "leaderGoals": 5,
+      "leaderConceded": 0,
+      "leaderTouches": 32
+    },
+    {
+      "generation": 30,
+      "leaderMeanFitness": 0.85198,
+      "leaderGoals": 7,
+      "leaderConceded": 2,
+      "leaderTouches": 36
+    },
+    {
+      "generation": 35,
+      "leaderMeanFitness": 0.97511,
+      "leaderGoals": 9,
+      "leaderConceded": 3,
+      "leaderTouches": 25
+    },
+    {
+      "generation": 40,
+      "leaderMeanFitness": 0.55849,
+      "leaderGoals": 5,
+      "leaderConceded": 2,
+      "leaderTouches": 44
+    },
+    {
+      "generation": 45,
+      "leaderMeanFitness": 0.87061,
+      "leaderGoals": 7,
+      "leaderConceded": 2,
+      "leaderTouches": 38
+    },
+    {
+      "generation": 50,
+      "leaderMeanFitness": 0.65926,
+      "leaderGoals": 5,
+      "leaderConceded": 1,
+      "leaderTouches": 54
+    },
+    {
+      "generation": 55,
+      "leaderMeanFitness": 0.6798,
+      "leaderGoals": 5,
+      "leaderConceded": 1,
+      "leaderTouches": 34
+    },
+    {
+      "generation": 60,
+      "leaderMeanFitness": 0.66808,
+      "leaderGoals": 5,
+      "leaderConceded": 1,
+      "leaderTouches": 46
+    },
+    {
+      "generation": 65,
+      "leaderMeanFitness": 0.46495,
+      "leaderGoals": 3,
+      "leaderConceded": 0,
+      "leaderTouches": 7
+    },
+    {
+      "generation": 70,
+      "leaderMeanFitness": 0.84731,
+      "leaderGoals": 6,
+      "leaderConceded": 1,
+      "leaderTouches": 44
+    },
+    {
+      "generation": 75,
+      "leaderMeanFitness": 1.39682,
+      "leaderGoals": 10,
+      "leaderConceded": 2,
+      "leaderTouches": 37
+    },
+    {
+      "generation": 80,
+      "leaderMeanFitness": 0.9021,
+      "leaderGoals": 5,
+      "leaderConceded": 0,
+      "leaderTouches": 19
+    },
+    {
+      "generation": 85,
+      "leaderMeanFitness": 0.88919,
+      "leaderGoals": 6,
+      "leaderConceded": 1,
+      "leaderTouches": 55
+    },
+    {
+      "generation": 90,
+      "leaderMeanFitness": 1.19454,
+      "leaderGoals": 7,
+      "leaderConceded": 0,
+      "leaderTouches": 62
+    },
+    {
+      "generation": 95,
+      "leaderMeanFitness": 0.86741,
+      "leaderGoals": 5,
+      "leaderConceded": 0,
+      "leaderTouches": 41
+    },
+    {
+      "generation": 100,
+      "leaderMeanFitness": 0.65923,
+      "leaderGoals": 4,
+      "leaderConceded": 0,
+      "leaderTouches": 43
+    },
+    {
+      "generation": 105,
+      "leaderMeanFitness": 0.99375,
+      "leaderGoals": 7,
+      "leaderConceded": 1,
+      "leaderTouches": 44
+    },
+    {
+      "generation": 110,
+      "leaderMeanFitness": 1.35662,
+      "leaderGoals": 8,
+      "leaderConceded": 0,
+      "leaderTouches": 38
+    },
+    {
+      "generation": 115,
+      "leaderMeanFitness": 1.00868,
+      "leaderGoals": 8,
+      "leaderConceded": 2,
+      "leaderTouches": 56
+    },
+    {
+      "generation": 120,
+      "leaderMeanFitness": 1.17084,
+      "leaderGoals": 8,
+      "leaderConceded": 1,
+      "leaderTouches": 47
+    },
+    {
+      "generation": 125,
+      "leaderMeanFitness": 0.88839,
+      "leaderGoals": 8,
+      "leaderConceded": 3,
+      "leaderTouches": 48
+    },
+    {
+      "generation": 130,
+      "leaderMeanFitness": 0.88847,
+      "leaderGoals": 6,
+      "leaderConceded": 1,
+      "leaderTouches": 40
+    },
+    {
+      "generation": 135,
+      "leaderMeanFitness": 0.83818,
+      "leaderGoals": 6,
+      "leaderConceded": 1,
+      "leaderTouches": 47
+    },
+    {
+      "generation": 140,
+      "leaderMeanFitness": 1.18303,
+      "leaderGoals": 7,
+      "leaderConceded": 0,
+      "leaderTouches": 81
+    },
+    {
+      "generation": 145,
+      "leaderMeanFitness": 0.82732,
+      "leaderGoals": 7,
+      "leaderConceded": 2,
+      "leaderTouches": 40
+    },
+    {
+      "generation": 150,
+      "leaderMeanFitness": 1.21206,
+      "leaderGoals": 8,
+      "leaderConceded": 1,
+      "leaderTouches": 69
+    },
+    {
+      "generation": 155,
+      "leaderMeanFitness": 1.05468,
+      "leaderGoals": 7,
+      "leaderConceded": 1,
+      "leaderTouches": 57
+    },
+    {
+      "generation": 160,
+      "leaderMeanFitness": 0.99101,
+      "leaderGoals": 8,
+      "leaderConceded": 2,
+      "leaderTouches": 53
+    },
+    {
+      "generation": 165,
+      "leaderMeanFitness": 1.0393,
+      "leaderGoals": 8,
+      "leaderConceded": 2,
+      "leaderTouches": 92
+    },
+    {
+      "generation": 170,
+      "leaderMeanFitness": 1.1761,
+      "leaderGoals": 8,
+      "leaderConceded": 1,
+      "leaderTouches": 151
+    },
+    {
+      "generation": 175,
+      "leaderMeanFitness": 1.36762,
+      "leaderGoals": 10,
+      "leaderConceded": 2,
+      "leaderTouches": 105
+    },
+    {
+      "generation": 180,
+      "leaderMeanFitness": 1.02706,
+      "leaderGoals": 9,
+      "leaderConceded": 3,
+      "leaderTouches": 75
+    },
+    {
+      "generation": 185,
+      "leaderMeanFitness": 0.83349,
+      "leaderGoals": 9,
+      "leaderConceded": 4,
+      "leaderTouches": 64
+    },
+    {
+      "generation": 190,
+      "leaderMeanFitness": 1.35434,
+      "leaderGoals": 9,
+      "leaderConceded": 1,
+      "leaderTouches": 55
+    },
+    {
+      "generation": 195,
+      "leaderMeanFitness": 1.17962,
+      "leaderGoals": 9,
+      "leaderConceded": 2,
+      "leaderTouches": 126
+    },
+    {
+      "generation": 200,
+      "leaderMeanFitness": 0.6889,
+      "leaderGoals": 7,
+      "leaderConceded": 3,
+      "leaderTouches": 82
+    },
+    {
+      "generation": 205,
+      "leaderMeanFitness": 0.54136,
+      "leaderGoals": 4,
+      "leaderConceded": 1,
+      "leaderTouches": 63
+    },
+    {
+      "generation": 210,
+      "leaderMeanFitness": 1.01173,
+      "leaderGoals": 6,
+      "leaderConceded": 0,
+      "leaderTouches": 64
+    },
+    {
+      "generation": 215,
+      "leaderMeanFitness": 1.34854,
+      "leaderGoals": 10,
+      "leaderConceded": 2,
+      "leaderTouches": 69
+    },
+    {
+      "generation": 220,
+      "leaderMeanFitness": 1.17529,
+      "leaderGoals": 11,
+      "leaderConceded": 4,
+      "leaderTouches": 61
+    },
+    {
+      "generation": 225,
+      "leaderMeanFitness": 1.34896,
+      "leaderGoals": 10,
+      "leaderConceded": 2,
+      "leaderTouches": 68
+    },
+    {
+      "generation": 230,
+      "leaderMeanFitness": 0.99539,
+      "leaderGoals": 8,
+      "leaderConceded": 2,
+      "leaderTouches": 56
+    },
+    {
+      "generation": 235,
+      "leaderMeanFitness": 1.17605,
+      "leaderGoals": 8,
+      "leaderConceded": 1,
+      "leaderTouches": 44
+    },
+    {
+      "generation": 240,
+      "leaderMeanFitness": 0.81605,
+      "leaderGoals": 6,
+      "leaderConceded": 1,
+      "leaderTouches": 133
+    },
+    {
+      "generation": 245,
+      "leaderMeanFitness": 0.65034,
+      "leaderGoals": 7,
+      "leaderConceded": 3,
+      "leaderTouches": 61
+    },
+    {
+      "generation": 250,
+      "leaderMeanFitness": 1.55508,
+      "leaderGoals": 9,
+      "leaderConceded": 0,
+      "leaderTouches": 77
+    },
+    {
+      "generation": 255,
+      "leaderMeanFitness": 0.83153,
+      "leaderGoals": 8,
+      "leaderConceded": 3,
+      "leaderTouches": 59
+    },
+    {
+      "generation": 260,
+      "leaderMeanFitness": 1.16881,
+      "leaderGoals": 10,
+      "leaderConceded": 3,
+      "leaderTouches": 41
+    },
+    {
+      "generation": 265,
+      "leaderMeanFitness": 1.17809,
+      "leaderGoals": 8,
+      "leaderConceded": 1,
+      "leaderTouches": 41
+    },
+    {
+      "generation": 270,
+      "leaderMeanFitness": 1.15065,
+      "leaderGoals": 9,
+      "leaderConceded": 2,
+      "leaderTouches": 44
+    },
+    {
+      "generation": 275,
+      "leaderMeanFitness": 1.17215,
+      "leaderGoals": 7,
+      "leaderConceded": 0,
+      "leaderTouches": 31
+    },
+    {
+      "generation": 280,
+      "leaderMeanFitness": 1.36159,
+      "leaderGoals": 8,
+      "leaderConceded": 0,
+      "leaderTouches": 52
+    }
+  ]
+}
